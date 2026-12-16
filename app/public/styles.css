@@ -1,0 +1,23 @@
+:root{--sage:#4f8a78;--sage-dark:#2f5d50;--navy:#1d3a5f;--sand:#f6f3ec;--ink:#1f2a33;--warn:#b4531f;--ok:#2f7d4f;--line:#d9d4c7}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--sand)}
+main{max-width:640px;margin:0 auto;padding:20px 18px 60px}
+h1,h2,h3{color:var(--navy);line-height:1.2}
+h1{font-size:2rem;margin:.4em 0 .3em}
+.brand{font-weight:700;color:var(--sage-dark);letter-spacing:.02em}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+.btn{display:inline-block;background:var(--sage-dark);color:#fff;border:0;border-radius:12px;padding:14px 22px;font-size:1rem;font-weight:600;cursor:pointer;text-decoration:none;min-height:48px}
+.btn:hover{background:var(--navy)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.btn.secondary{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:14px;margin:8px 0;font-size:1rem;cursor:pointer;min-height:48px;color:var(--ink)}
+.opt:hover,.opt:focus{border-color:var(--sage)}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--sage);transition:width .2s}
+label{display:block;font-weight:600;margin-top:12px}
+input{width:100%;padding:12px;border:2px solid var(--line);border-radius:10px;font-size:1rem;margin-top:4px}
+.msg{padding:12px;border-radius:10px;margin:12px 0}.msg.err{background:#fbe9e0;color:var(--warn)}.msg.ok{background:#e3f3ea;color:var(--ok)}.msg.info{background:#e8eef6;color:var(--navy)}
+.demo{display:inline-block;background:#fff3cd;color:#7a5b00;border:1px solid #e6c765;border-radius:8px;padding:2px 8px;font-size:.8rem;font-weight:700}
+.alarm{border-left:6px solid var(--warn)}
+small,.muted{color:#5b6670}
+footer{margin-top:32px;font-size:.85rem;color:#5b6670}
+details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600}

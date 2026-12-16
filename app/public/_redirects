@@ -1,0 +1,9 @@
+# Cerradura real: solo el rol buyer recibe estos archivos. El resto va al login.
+/portal.html            /portal.html            200!  Role=buyer
+/portal.html            /login.html             401!
+/portal                 /portal.html            200!  Role=buyer
+/portal                 /login.html             401!
+/portal/                /portal.html            200!  Role=buyer
+/portal/                /login.html             401!
+/portal-assets/*        /portal-assets/:splat   200!  Role=buyer
+/portal-assets/*        /login.html             401!
